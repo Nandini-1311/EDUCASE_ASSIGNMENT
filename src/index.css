@@ -1,0 +1,51 @@
+:root {
+  --bg: #f5f4f1;
+  --surface: #ffffff;
+  --heading: #1d232f;
+  --muted: #74788a;
+  --accent: #6d32ff;
+  --frame-border: #d9dce4;
+  --input-border: #d6d8df;
+  --shadow-soft:
+    0 24px 50px rgba(33, 37, 51, 0.08),
+    0 6px 18px rgba(33, 37, 51, 0.06);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--muted);
+  background:
+    radial-gradient(circle at top left, rgba(126, 87, 255, 0.08), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(255, 187, 120, 0.12), transparent 24%),
+    var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: none;
+}
+
+#root {
+  min-height: 100svh;
+}
